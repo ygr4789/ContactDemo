@@ -1,0 +1,12 @@
+external/
+results/
+logs/
+__pycache__/
+*.pyc
+imgui.ini
+.polyscope.ini
+
+# Claude Code files
+CLAUDE.md
+.claude/
+docs/

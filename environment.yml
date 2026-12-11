@@ -1,0 +1,16 @@
+# micromamba env create -f environment.yml && micromamba activate contactdemo
+name: contactdemo
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - matplotlib
+  - meshio
+  - pyvista>=0.49
+  - imageio
+  - imageio-ffmpeg
+  - pip
+  - pip:
+      - warp-lang
